@@ -98,6 +98,7 @@ Hi! I'm **Jaeseong Kim**, a senior undergraduate student in Computer Science at 
 <div class="tl-entry">
 <span class="tl-badge tl-badge-top">★ AACL-IJCNLP 2026</span>
 <span class="tl-title">Pretraining Builds Cooperation, Not Components: Tracking Inter-Layer Coordination via Lie Brackets</span>
+<span class="tl-sub">Findings</span>
 </div>
 
 <div class="tl-entry">
@@ -113,6 +114,7 @@ Hi! I'm **Jaeseong Kim**, a senior undergraduate student in Computer Science at 
 <div class="tl-entry">
 <span class="tl-badge tl-badge-top">★ AACL-IJCNLP 2026</span>
 <span class="tl-title">When Quality Filters Backfire: Agreement-Based Latent Filtering Hurts Bootstrap Pretraining (PAIR)</span>
+<span class="tl-sub">Findings</span>
 </div>
 
 <div class="tl-entry">
