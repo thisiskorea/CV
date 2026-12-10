@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm Jaeseong Kim, a senior in Computer Science at Semyung University. I work in the Data Intelligence Lab with Prof. Suan Lee, and since July 2026 I've been a research intern at the MLP Lab at KAIST with Prof. Kyung-tae Lim.
+I'm Jaeseong Kim, a senior in Computer Science at Semyung University. I work in the Data Intelligence Lab with Prof. Suan Lee, and from July to November 2026 I was a research intern at the MLP Lab at KAIST with Prof. Kyung-tae Lim.
 
 I study what happens inside large language models: how concepts are arranged in their hidden representations, and how layers come to work together during pretraining. I also try to put what I find to use, mostly for jailbreak detection and watermarking.
 
@@ -32,7 +32,7 @@ I graduate in February 2027 and am looking for a graduate program.
 
 ## Research Experience
 
-- **Research Intern**, Multimodal Language Processing Lab (MLP Lab), KAIST (Jul. 2026 - Present)
+- **Research Intern**, Multimodal Language Processing Lab (MLP Lab), KAIST (Jul. 2026 - Nov. 2026)
   - Advisor: Prof. Kyung-tae Lim
 - **Research Intern**, Decision Making Lab, Korea University (Apr. 2026 - Jun. 2026)
   - Advisor: Prof. Byung-Jun Lee
@@ -41,7 +41,7 @@ I graduate in February 2027 and am looking for a graduate program.
 
 ## Service
 
-- Reviewer, Neural Networks (Elsevier), 2026
+- Conference Reviewer, International Conference on Learning Representations (ICLR), 2026
 
 ## Timeline
 
@@ -58,8 +58,8 @@ I graduate in February 2027 and am looking for a graduate program.
 ### 2026
 
 <ul class="tl">
-<li><span class="tl-tag">Internship</span><span class="tl-body">Research Intern, Multimodal Language Processing Lab (MLP Lab), KAIST <span class="tl-sub">Advisor: Prof. Kyung-tae Lim · Jul. 2026 ~ Present</span></span></li>
-<li><span class="tl-tag">Service</span><span class="tl-body">Reviewer, Neural Networks (Elsevier) <span class="tl-sub">2026</span></span></li>
+<li><span class="tl-tag">Internship</span><span class="tl-body">Research Intern, Multimodal Language Processing Lab (MLP Lab), KAIST <span class="tl-sub">Advisor: Prof. Kyung-tae Lim · Jul. 2026 ~ Nov. 2026</span></span></li>
+<li><span class="tl-tag">Service</span><span class="tl-body">Reviewer, ICLR <span class="tl-sub">2026</span></span></li>
 <li><span class="tl-tag">Internship</span><span class="tl-body">Research Intern, Decision Making Lab, Korea University <span class="tl-sub">Advisor: Prof. Byung-Jun Lee · Apr. 2026 ~ Jun. 2026</span></span></li>
 <li><span class="tl-tag tl-top">AAAI 2027</span><span class="tl-body">Functional Depth Is Learned: Isolating the Computation That Layers Produce Only Together <span class="tl-sub">Main Technical Track</span></span></li>
 <li><span class="tl-tag tl-top">AACL-IJCNLP 2026</span><span class="tl-body">Pretraining Builds Cooperation, Not Components: Tracking Inter-Layer Coordination via Lie Brackets <span class="tl-sub">Findings</span></span></li>
