@@ -1,0 +1,77 @@
+- slug: aacl-2026
+  title: "AACL-IJCNLP 2026"
+  place: "Macau · Nov. 2026"
+  main: "Poster for “Pretraining Builds Cooperation, Not Components”"
+  layout: side
+  more:
+    - "Ruins of St. Paul's, Macau"
+    - "Canal inside the Venetian"
+    - "Clock tower at night, Cotai"
+    - "Cotai at night"
+    - "Hong Kong Disneyland"
+    - "Castle light show"
+- slug: ecml-2026
+  title: "ECML PKDD 2026"
+  place: "Naples · Sep. 2026"
+  main: "A street in Naples"
+  layout: side
+  more:
+    - "Pompeii"
+    - "Pizza in Naples"
+    - "Colosseum, Rome"
+    - "Trevi Fountain"
+    - "St. Peter's Basilica"
+    - "Inside St. Peter's"
+- slug: uai-2026
+  title: "UAI 2026"
+  place: "Amsterdam · Aug. 2026"
+  main: "Poster for “Same Benchmark, Same Subspace”"
+  layout: side
+  more:
+    - "Royal Palace, Dam Square"
+    - "Rijksmuseum"
+    - "Canal at night"
+    - "Sunflowers, Van Gogh Museum"
+    - "Fries with mayo"
+    - "Antwerp Central Station"
+    - "Cathedral of Our Lady, Antwerp"
+    - "Rooftop in Antwerp"
+    - "Amsterdam Centraal at night"
+- slug: kdd-2026
+  title: "KDD 2026"
+  place: "Jeju · Aug. 2026"
+  main: "ICC Jeju"
+  layout: stack
+  more:
+    - "Sponsor pillar in the lobby"
+    - "Jeongbang Falls"
+    - "Yakcheonsa Temple"
+- slug: acl-2026
+  title: "ACL 2026 Student Research Workshop"
+  place: "San Diego · Jul. 2026"
+  main: "At the ACL 2026 photo wall"
+  layout: stack
+  more:
+    - "With the poster"
+    - "Venue entrance"
+    - "San Diego Bay"
+    - "Fourth of July by the bay"
+    - "On the way in"
+    - "Grand Hyatt"
+- slug: kcc-2025
+  title: "KCC 2025"
+  place: "Jeju · Jul. 2025"
+  main: "K-GovExam poster"
+  layout: side
+- slug: lecture-2025
+  title: "Transformer & LLM lecture"
+  place: "Semyung University · May 2025"
+  main: "Teaching the LLM part of the Hands-on Skill-up course"
+  layout: stack
+- slug: kcc-2024
+  title: "KCC 2024"
+  place: "Jeju · Jun. 2024"
+  main: "First poster"
+  layout: side
+  more:
+    - "Jeju Airport"

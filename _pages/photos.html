@@ -1,0 +1,43 @@
+---
+layout: archive
+title: "Photos"
+permalink: /photos/
+author_profile: true
+---
+
+{% include base_path %}
+
+<style>
+.ph{margin:0 0 3em}
+.ph h2{font-size:1.15em;margin:0 0 .1em;border:0;padding:0}
+.ph-place{color:#777;font-size:.85em;margin:0 0 .7em}
+.ph img{display:block;width:100%;border-radius:2px}
+.ph figure{margin:0}
+.ph figcaption{font-size:.75em;color:#777;margin-top:.35em;text-align:left}
+.ph-grid{display:grid;gap:6px;grid-template-columns:repeat(3,1fr);margin-top:6px}
+.ph-grid img{aspect-ratio:1/1;object-fit:cover}
+.ph-side{display:flex;gap:6px;align-items:flex-start}
+.ph-side .ph-main{flex:0 0 44%}
+.ph-side .ph-grid{flex:1;margin-top:0;grid-template-columns:repeat(3,1fr)}
+@media (max-width:600px){.ph-side{display:block}.ph-side .ph-grid{margin-top:6px}}
+</style>
+
+{% for ev in site.data.photos %}
+{% assign dir = base_path | append: "/images/photos/" | append: ev.slug %}
+<section class="ph">
+  <h2>{{ ev.title }}</h2>
+  <p class="ph-place">{{ ev.place }}</p>
+  <div class="{% if ev.layout == 'side' %}ph-side{% endif %}">
+    <figure class="ph-main">
+      <a href="{{ dir }}/00.jpg"><img src="{{ dir }}/00.jpg" alt="{{ ev.main | escape }}" loading="lazy"></a>
+      <figcaption>{{ ev.main }}</figcaption>
+    </figure>
+    {% if ev.more %}
+    <div class="ph-grid">
+      {% for cap in ev.more %}{% assign n = forloop.index | prepend: "0" | slice: -2, 2 %}
+      <a href="{{ dir }}/{{ n }}.jpg" title="{{ cap | escape }}"><img src="{{ dir }}/{{ n }}_t.jpg" alt="{{ cap | escape }}" loading="lazy"></a>{% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endfor %}
