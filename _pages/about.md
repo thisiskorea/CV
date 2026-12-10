@@ -38,6 +38,13 @@ I graduate in February 2027 and am looking for a graduate program.
 - **Undergraduate Researcher**, Data Intelligence Lab, Semyung University (Mar. 2023 - Present)
   - Advisor: Prof. Suan Lee
 
+## Awards
+
+- Best Paper Award Runner-Up, IEEE BigComp 2026
+- President's Award, Semyung University, 2025
+- Grand Prize, KCC 2025 (K-GovExam)
+- Encouragement Award, IEIE 2025
+
 ## Service
 
 - Conference Reviewer, International Conference on Learning Representations (ICLR), 2026
@@ -54,22 +61,27 @@ I graduate in February 2027 and am looking for a graduate program.
 @media (max-width:600px){.tl li{display:block}.tl-tag{display:block;font-size:.9em}}
 </style>
 
+### 2027
+
+<ul class="tl">
+<li><span class="tl-tag tl-top">AAAI 2027</span><span class="tl-body">Functional Depth Is Learned: Isolating the Computation That Layers Produce Only Together <span class="tl-sub">Main Technical Track</span></span></li>
+</ul>
+
 ### 2026
 
 <ul class="tl">
-<li><span class="tl-tag">Internship</span><span class="tl-body">Research Intern, Multimodal Language Processing Lab (MLP Lab), KAIST <span class="tl-sub">Advisor: Prof. Kyung-tae Lim · Jul. 2026 ~ Nov. 2026</span></span></li>
-<li><span class="tl-tag">Service</span><span class="tl-body">Reviewer, ICLR <span class="tl-sub">2026</span></span></li>
-<li><span class="tl-tag">Internship</span><span class="tl-body">Research Intern, Decision Making Lab, Korea University <span class="tl-sub">Advisor: Prof. Byung-Jun Lee · Apr. 2026 ~ Jun. 2026</span></span></li>
-<li><span class="tl-tag tl-top">AAAI 2027</span><span class="tl-body">Functional Depth Is Learned: Isolating the Computation That Layers Produce Only Together <span class="tl-sub">Main Technical Track</span></span></li>
 <li><span class="tl-tag tl-top">AACL-IJCNLP 2026</span><span class="tl-body">Pretraining Builds Cooperation, Not Components: Tracking Inter-Layer Coordination via Lie Brackets <span class="tl-sub">Findings</span></span></li>
 <li><span class="tl-tag tl-top">AACL-IJCNLP 2026</span><span class="tl-body">Auditing PEFT Claims: A Stability Probe Unifying Three LoRA-Variant Failure Modes <span class="tl-sub">Oral</span></span></li>
 <li><span class="tl-tag tl-top">AACL-IJCNLP 2026</span><span class="tl-body">Memorization or Extraction? Auditing LLM-Based Recovery of Scientific Assumptions</span></li>
 <li><span class="tl-tag tl-top">AACL-IJCNLP 2026</span><span class="tl-body">When Quality Filters Backfire: Agreement-Based Latent Filtering Hurts Bootstrap Pretraining <span class="tl-sub">Findings</span></span></li>
 <li><span class="tl-tag tl-top">EMNLP 2026</span><span class="tl-body">Linearly Readable, Not Robust: How Linear Jailbreak Probes Conflate Benign Register with Adversarial Intent <span class="tl-sub">Findings</span></span></li>
+<li><span class="tl-tag tl-top">ECML PKDD 2026</span><span class="tl-body">The Latent Hivemind: Do LLMs Converge in How They Think?</span></li>
 <li><span class="tl-tag tl-top">UAI 2026</span><span class="tl-body">Same Benchmark, Same Subspace: Task-Selective Convergence in LLM Representations</span></li>
 <li><span class="tl-tag tl-top">KDD 2026</span><span class="tl-body">EuraGovExam: A Multilingual Multimodal Benchmark from Real-World Civil Service Exams <span class="tl-sub">Datasets &amp; Benchmarks Track</span></span></li>
-<li><span class="tl-tag tl-top">ECML PKDD 2026</span><span class="tl-body">The Latent Hivemind: Do LLMs Converge in How They Think?</span></li>
+<li><span class="tl-tag">Internship</span><span class="tl-body">Research Intern, Multimodal Language Processing Lab (MLP Lab), KAIST <span class="tl-sub">Advisor: Prof. Kyung-tae Lim · Jul. 2026 ~ Nov. 2026</span></span></li>
 <li><span class="tl-tag">ACL SRW 2026</span><span class="tl-body">How Language Directions Align with Token Geometry in Multilingual LLMs</span></li>
+<li><span class="tl-tag">Internship</span><span class="tl-body">Research Intern, Decision Making Lab, Korea University <span class="tl-sub">Advisor: Prof. Byung-Jun Lee · Apr. 2026 ~ Jun. 2026</span></span></li>
+<li><span class="tl-tag">Service</span><span class="tl-body">Reviewer, ICLR <span class="tl-sub">2026</span></span></li>
 <li><span class="tl-tag">Preprint</span><span class="tl-body">Semantic Directions Emerge from Sparse Token Mixture</span></li>
 <li><span class="tl-tag">IEEE BigComp</span><span class="tl-body">Analyzing LLM Safety Circumvention via Multilingual Euphemistic Coating</span></li>
 <li><span class="tl-tag">IEEE BigComp</span><span class="tl-body">Linear Separability & Feature Importance Analysis in LLM Representation Spaces <span class="tl-sub">Best Paper Award Runner-Up</span></span></li>
