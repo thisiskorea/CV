@@ -9,15 +9,14 @@ redirect_from:
 
 I'm Jaeseong Kim, a senior in Computer Science at Semyung University. I work in the Data Intelligence Lab with Prof. Suan Lee, and from July to November 2026 I was a research intern at the MLP Lab at KAIST with Prof. Kyung-tae Lim.
 
-I study what happens inside large language models: how concepts are arranged in their hidden representations, and how layers come to work together during pretraining. I also try to put what I find to use, mostly for jailbreak detection and watermarking. Lately I've also become very interested in neuroscience.
+I study what happens inside large language models: how concepts are arranged in their hidden representations, and how layers come to work together during pretraining. I also try to put what I find to use, mostly for jailbreak detection and watermarking. Recently I've become interested in neuroscience.
 
 I graduate in February 2027 and am looking for a graduate program.
 
 ## Selected Papers
 
-- [Pretraining Builds Cooperation, Not Components: Tracking Inter-Layer Coordination via Lie Brackets](/CV/paper/Pretraining%20Builds%20Cooperation.pdf)
-- [Semantic Directions Emerge from Sparse Token Mixtures](/CV/paper/Semantic_Directions_Emerge_from_Sparse_Token_Mixtures%20(89).pdf)
-- [EuraGovExam: A Multilingual Multimodal Benchmark](/CV/paper/EuraGovExam%20(101).pdf)
+- [Functional Depth Is Learned: Isolating the Computation That Layers Produce Only Together](https://arxiv.org/abs/2611.27911)
+- [EuraGovExam: A Multilingual Multimodal Benchmark from Real-World Civil Service Exams](https://arxiv.org/abs/2603.27223)
 
 ## Research Interests
 

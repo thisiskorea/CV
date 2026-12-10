@@ -9,5 +9,6 @@ note: 'Main Technical Track'
 citation_authors: '<strong>Jaeseong Kim</strong>, Kyung-tae Lim'
 toptier: true
 paperurl: ''
+arxivurl: 'https://arxiv.org/abs/2611.27911'
 excerpt: ''
 ---
