@@ -8,5 +8,8 @@ venue: 'European Conference on Machine Learning and Principles and Practice of K
 toptier: true
 citation_authors: '<strong>Jaeseong Kim</strong>, Suan Lee'
 paperurl: ''
+media:
+  - name: 'Semyung Univ.'
+    url: 'https://www.semyung.ac.kr/cop/bbs/BBSMSTR_000000001437/selectBoardArticle.do?nttId=477142'
 excerpt: ''
 ---

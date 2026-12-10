@@ -16,9 +16,11 @@ arxivurl: 'https://arxiv.org/abs/2603.27223'
 media:
   - name: 'iNewsToday'
     url: 'http://www.enewstoday.co.kr/news/articleView.html?idxno=2435502'
+  - name: 'Chungbuk Ilbo'
+    url: 'https://www.inews365.com/news/article.html?no=921929'
   - name: 'Chungcheong TV'
     url: 'http://www.chungcheongtv.com/bbs/board.php?bo_table=news&wr_id=455877'
-  - name: 'Semyung Univ. News'
+  - name: 'Semyung Univ.'
     url: 'https://law.semyung.ac.kr/cop/bbs/BBSMSTR_000000000327/selectBoardArticle.do?nttId=476012'
 excerpt: ''
 ---

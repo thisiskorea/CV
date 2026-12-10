@@ -9,5 +9,8 @@ note: 'Findings'
 citation_authors: '<strong>Jaeseong Kim</strong>, Suan Lee'
 toptier: true
 paperurl: '/CV/paper/Pretraining Builds Cooperation.pdf'
+media:
+  - name: 'Semyung Univ.'
+    url: 'https://www.semyung.ac.kr/cop/bbs/BBSMSTR_000000001437/selectBoardArticle.do?nttId=487404'
 excerpt: ''
 ---
