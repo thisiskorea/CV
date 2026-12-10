@@ -9,7 +9,7 @@ redirect_from:
 
 I'm Jaeseong Kim, a senior in Computer Science at Semyung University. I work in the Data Intelligence Lab with Prof. Suan Lee, and from July to November 2026 I was a research intern at the MLP Lab at KAIST with Prof. Kyung-tae Lim.
 
-I study what happens inside large language models: how concepts are arranged in their hidden representations, and how layers come to work together during pretraining. I also try to put what I find to use, mostly for jailbreak detection and watermarking.
+I study what happens inside large language models: how concepts are arranged in their hidden representations, and how layers come to work together during pretraining. I also try to put what I find to use, mostly for jailbreak detection and watermarking. Lately I've also become very interested in neuroscience.
 
 I graduate in February 2027 and am looking for a graduate program.
 
