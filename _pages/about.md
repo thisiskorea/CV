@@ -76,8 +76,6 @@ I graduate in February 2027 and am looking for a graduate program.
 <li><span class="tl-tag">IEEE BigComp</span><span class="tl-body">Linear Separability & Feature Importance Analysis in LLM Representation Spaces <span class="tl-sub">Best Paper Award Runner-Up</span></span></li>
 <li><span class="tl-tag">Grant</span><span class="tl-body">Training-Free LLM Watermarking and Detection via Linear Projection of Hidden-Representation Perturbations Based on a Linear LM-Head Structure <span class="tl-sub">National Research Foundation of Korea (NRF), Young Researcher Program (3 yrs, 2026 ~)</span></span></li>
 <li><span class="tl-tag">Grant</span><span class="tl-body">Text-to-SQL Solution Service, Year 3 (Beomik Co., Ltd.) <span class="tl-sub">TIPA (2026.01 ~)</span></span></li>
-<li><span class="tl-tag">KSC 2024</span><span class="tl-body">Depth-Up Scaling을 활용한 언어 모델 증강과 소규모 데이터 학습 성능 비교 (Language Model Augmentation via Depth-Up Scaling and a Small-Data Training Performance Comparison)</span></li>
-<li><span class="tl-tag">KDBC 2024</span><span class="tl-body">Improving Text-to-SQL Model Performance via Step-by-Step Learning</span></li>
 </ul>
 
 ### 2025
@@ -85,24 +83,15 @@ I graduate in February 2027 and am looking for a graduate program.
 <ul class="tl">
 <li><span class="tl-tag">IEIE</span><span class="tl-body">한국어 완곡 코팅을 통한 LLM 안전성 우회 분석 (Analyzing LLM Safety Circumvention via Korean Euphemistic Coating) <span class="tl-sub">Encouragement Award</span></span></li>
 <li><span class="tl-tag">Grant</span><span class="tl-body">Command Decision Support Ontology & Agent Development (NAVIWORKS) <span class="tl-sub">Research Contract (2025.10 ~ 2026.03)</span></span></li>
-<li><span class="tl-tag">Journal of KIISE</span><span class="tl-body">LLM as a Search: 사용자 의도 분석을 통한 지능형 법률 문서 검색 (LLM as a Search: Intelligent Legal Document Retrieval via User Intent Analysis)</span></li>
 <li><span class="tl-tag">Grant</span><span class="tl-body">Multimodal AI-based IR Pitch Evaluation System "PitchScore", Year 1 (Pitches Partners Inc.) <span class="tl-sub">Ministry of SMEs and Startups (2025.07 ~ 2025.12)</span></span></li>
-<li><span class="tl-tag">DBR</span><span class="tl-body">Improving Text-to-SQL Model Performance via Step-by-Step and Self-Debug Approaches</span></li>
 <li><span class="tl-tag">Scholarship</span><span class="tl-body">Academic Excellence Scholarship (3rd place)</span></li>
-<li><span class="tl-tag">KCC 2024</span><span class="tl-body">법률 QA 데이터셋을 이용한 거대 언어 모델 학습 (Training Large Language Models Using a Legal QA Dataset)</span></li>
-<li><span class="tl-tag">KCC 2024</span><span class="tl-body">파인튜닝, RAG, 프롬프트 기반 언러닝 방법의 성능 비교 분석 (A Comparative Analysis of Fine-tuning, RAG, and Prompt-based Unlearning Methods)</span></li>
-<li><span class="tl-tag">KSC 2023</span><span class="tl-body">서로 다른 언어 모델의 상징적 지식 증류를 이용한 경량화된 감정 분석 모델 (A Lightweight Sentiment Analysis Model via Symbolic Knowledge Distillation across Language Models)</span></li>
 <li><span class="tl-tag">Scholarship</span><span class="tl-body">Career Exploration Credit Program Scholarship</span></li>
-<li><span class="tl-tag">KDBC 2025</span><span class="tl-body">LLM 내부의 질서: 잠재 공간에서의 태스크별 표현 조직화 분석 (Order Within LLMs: Analyzing Task-specific Representation Organization in Latent Spaces)</span></li>
 <li><span class="tl-tag">KCC 2025</span><span class="tl-body">K-GovExam: 한국 공무원 시험 기반 LLM 평가용 데이터셋 구축 (K-GovExam: Building an LLM Evaluation Dataset from Korean Civil Service Exams) <span class="tl-sub">Grand Prize</span></span></li>
 <li><span class="tl-tag">KCC 2025</span><span class="tl-body">KIISE Service Contribution <span class="tl-sub">Special Contribution Award</span></span></li>
-<li><span class="tl-tag">KCC 2025</span><span class="tl-body">KO-SmallThinker: Reasoning 기반 소형 언어 모델 (KO-SmallThinker: Reasoning-based Small Language Models)</span></li>
-<li><span class="tl-tag">KCC 2025</span><span class="tl-body">Minimal Tuning, Maximum Gains: 선택적 레이어 파인튜닝 (Minimal Tuning, Maximum Gains: Selective Layer Fine-tuning)</span></li>
 <li><span class="tl-tag">Scholarship</span><span class="tl-body">Jecheon City Scholarship</span></li>
 <li><span class="tl-tag">Scholarship</span><span class="tl-body">Career Exploration Credit Program Scholarship</span></li>
 <li><span class="tl-tag">Award</span><span class="tl-body">President's Award, Semyung University</span></li>
 <li><span class="tl-tag">Teaching</span><span class="tl-body">Hands-on Skill-up: Transformer & LLM Lecture <span class="tl-sub">In charge of the LLM part · <a href="/CV/files/Transformer 설명 (5).pdf">Slides</a></span></span></li>
-<li><span class="tl-tag">Journal of KIISE</span><span class="tl-body">Efficiently Lightweight Korean LM with Post-layer Pruning & Multi-stage Fine-tuning</span></li>
 <li><span class="tl-tag">Grant</span><span class="tl-body">AI Learning-Support Platform, Year 2 (GT Attraction) <span class="tl-sub">TIPA (2025.01 ~ 2025.07)</span></span></li>
 <li><span class="tl-tag">Grant</span><span class="tl-body">Text-to-SQL Solution Service, Year 2 (Beomik Co., Ltd.) <span class="tl-sub">TIPA (2025.01 ~ 2025.12)</span></span></li>
 </ul>
