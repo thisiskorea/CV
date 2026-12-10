@@ -4,7 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/2025-korean-euphemism-llm-safety
 date: 2025-11-01
-venue: 'IEIE Conference'
+venue: 'IEIE Conference (IEIE 2025)'
 citation_authors: 'Sanghyun Gil, <strong>Jaeseong Kim</strong>, Suan Lee'
 paperurl: 'https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12551251'
 award: 'Encouragement Award'
