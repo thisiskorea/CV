@@ -44,6 +44,7 @@ I graduate in February 2027 and am looking for a graduate program.
 - President's Award, Semyung University, 2025
 - Grand Prize, KCC 2025 (K-GovExam)
 - Encouragement Award, IEIE 2025
+- Academic Excellence Scholarship, Semyung University, 2024 and 2025
 
 ## Service
 
@@ -95,7 +96,7 @@ I graduate in February 2027 and am looking for a graduate program.
 <li><span class="tl-tag">IEIE</span><span class="tl-body">한국어 완곡 코팅을 통한 LLM 안전성 우회 분석 (Analyzing LLM Safety Circumvention via Korean Euphemistic Coating) <span class="tl-sub">Encouragement Award</span></span></li>
 <li><span class="tl-tag">Grant</span><span class="tl-body">Command Decision Support Ontology & Agent Development (NAVIWORKS) <span class="tl-sub">Research Contract (2025.10 ~ 2026.03)</span></span></li>
 <li><span class="tl-tag">Grant</span><span class="tl-body">Multimodal AI-based IR Pitch Evaluation System "PitchScore", Year 1 (Pitches Partners Inc.) <span class="tl-sub">Ministry of SMEs and Startups (2025.07 ~ 2025.12)</span></span></li>
-<li><span class="tl-tag">Scholarship</span><span class="tl-body">Academic Excellence Scholarship (3rd place)</span></li>
+<li><span class="tl-tag">Scholarship</span><span class="tl-body">Academic Excellence Scholarship</span></li>
 <li><span class="tl-tag">Scholarship</span><span class="tl-body">Career Exploration Credit Program Scholarship</span></li>
 <li><span class="tl-tag">KCC 2025</span><span class="tl-body">K-GovExam: 한국 공무원 시험 기반 LLM 평가용 데이터셋 구축 (K-GovExam: Building an LLM Evaluation Dataset from Korean Civil Service Exams) <span class="tl-sub">Grand Prize</span></span></li>
 <li><span class="tl-tag">KCC 2025</span><span class="tl-body">KIISE Service Contribution <span class="tl-sub">Special Contribution Award</span></span></li>
@@ -113,7 +114,7 @@ I graduate in February 2027 and am looking for a graduate program.
 <li><span class="tl-tag">Grant</span><span class="tl-body">Text-to-SQL Solution Service, Year 1 (Beomik Co., Ltd.) <span class="tl-sub">TIPA (2024.10 ~ 2024.12)</span></span></li>
 <li><span class="tl-tag">Grant</span><span class="tl-body">AI Learning-Support Platform, Year 1 (GT Attraction) <span class="tl-sub">TIPA (2024.08 ~ 2024.12)</span></span></li>
 <li><span class="tl-tag">Hackathon</span><span class="tl-body">Upstage AI Hackathon: RAG-based Legal Language Model <span class="tl-sub">Summer 2024</span></span></li>
-<li><span class="tl-tag">Scholarship</span><span class="tl-body">Academic Excellence Scholarship (5th place)</span></li>
+<li><span class="tl-tag">Scholarship</span><span class="tl-body">Academic Excellence Scholarship</span></li>
 </ul>
 
 ### 2023
