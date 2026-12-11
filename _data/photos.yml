@@ -58,11 +58,26 @@
     - "Fourth of July by the bay"
     - "On the way in"
     - "Grand Hyatt"
+- slug: kcc-2025
+  title: "KCC 2025"
+  place: "Jeju · Jul. 2025"
+  main: "K-GovExam poster"
+  layout: side
 - slug: lecture-2025
   title: "Transformer & LLM lecture"
   place: "Semyung University · May 2025"
-  main: "Teaching the LLM part of the Hands-on Skill-up course"
+  main: "Explaining LoRA at the whiteboard"
   layout: stack
+  more:
+    - "Walking through the fine-tuning notebook"
+    - "Running the training cell"
+- slug: capstone-2024
+  title: "Project Lab Capstone Design exhibition"
+  place: "Chungbuk · Dec. 2024"
+  main: "Exhibition hall"
+  layout: side
+  more:
+    - "Posters in the hall"
 - slug: kcc-2024
   title: "KCC 2024"
   place: "Jeju · Jun. 2024"
