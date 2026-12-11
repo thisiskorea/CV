@@ -10,6 +10,7 @@
     - "Cotai at night"
     - "Hong Kong Disneyland"
     - "Castle light show"
+    - "At Hong Kong Disneyland"
 - slug: ecml-2026
   title: "ECML PKDD 2026"
   place: "Naples · Sep. 2026"
@@ -22,6 +23,7 @@
     - "Trevi Fountain"
     - "St. Peter's Basilica"
     - "Inside St. Peter's"
+    - "In Rome"
 - slug: uai-2026
   title: "UAI 2026"
   place: "Amsterdam · Aug. 2026"
@@ -37,6 +39,9 @@
     - "Cathedral of Our Lady, Antwerp"
     - "Rooftop in Antwerp"
     - "Amsterdam Centraal at night"
+    - "With the poster"
+    - "On a rooftop in Antwerp"
+    - "Mirror selfie in Amsterdam"
 - slug: kdd-2026
   title: "KDD 2026"
   place: "Jeju · Aug. 2026"
@@ -46,6 +51,13 @@
     - "Sponsor pillar in the lobby"
     - "Jeongbang Falls"
     - "Yakcheonsa Temple"
+- slug: bigcomp-2026
+  title: "IEEE BigComp 2026"
+  place: "Guangzhou · Feb. 2026"
+  main: "Receiving the Best Paper Award Runner-Up"
+  layout: stack
+  more:
+    - "The certificate"
 - slug: acl-2026
   title: "ACL 2026 Student Research Workshop"
   place: "San Diego · Jul. 2026"
@@ -63,6 +75,8 @@
   place: "Jeju · Jul. 2025"
   main: "K-GovExam poster"
   layout: side
+  more:
+    - "Grand Prize for K-GovExam, with the team"
 - slug: lecture-2025
   title: "Transformer & LLM lecture"
   place: "Semyung University · May 2025"

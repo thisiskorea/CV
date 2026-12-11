@@ -8,4 +8,7 @@ venue: 'IEEE International Conference on Big Data and Smart Computing (**BigComp
 citation_authors: '<strong>Jaeseong Kim</strong>, Sanghyun Gil, Suan Lee'
 paperurl: ''
 excerpt: ''
+media:
+  - name: 'Semyung Univ.'
+    url: 'https://www.semyung.ac.kr/cop/bbs/BBSMSTR_000000000203/selectBoardArticle.do?nttId=471901'
 ---
